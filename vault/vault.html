@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Lockbox Vault</title>
+    <link rel="stylesheet" href="vault.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>🔐 Lockbox Vault</h1>
+
+        <div class="master-box">
+            <input id="master" type="password" placeholder="Enter Master Password">
+            <input id="search" class="search-bar" placeholder="Search">
+            <button id="unlockBtn">Unlock</button>
+        </div>
+
+        <h2>Saved Entries</h2>
+        <div id="entries"></div>
+    </div>
+
+    <div id="editModal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <h3>Edit Entry</h3>
+            <input id="editSite" placeholder="Site" />
+            <input id="editUsername" placeholder="Username" />
+            <input id="editPassword" placeholder="Password" />
+            <button id="saveEdit">Save</button>
+            <button id="cancelEdit">Cancel</button>
+        </div>
+    </div>
+
+    <script type="module" src="vault.js"></script>
+</body>
+
+</html>
